@@ -1,4 +1,4 @@
-# This is a Wiki for Assignment #11 in ** Advanced Computer Networks (CS359) **  
+# This is a Wiki for Assignment #11 in **Advanced Computer Networks (CS359)**  
 
 ## Weekly Progress  
 
