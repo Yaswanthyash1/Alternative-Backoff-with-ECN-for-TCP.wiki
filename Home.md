@@ -5,20 +5,17 @@
 ### Week 1 (_January 26, 2025 - February 2, 2025_)
 - Read RFC 3168 and RFC 8511 and summarized their key concepts.
 - Understood that RFC 3168 introduces ECN for congestion signaling, while RFC 8511 proposes ABE to optimize congestion response.
-- Installed Linux and familiarized myself with fundamental aspects of NS-3.
-- Studied the RFCs in detail and documented key points.
+- Installed Linux and familiarized overselves with fundamental aspects of NS-3.
 
 ### Week 2 (_February 2, 2025 - February 9, 2025_)
-- Forked the ns3-dev repository on GitLab and added teammates as developers.
+- Forked the ns3-dev repository and explored the Internet and IPv4 modules.
 - Reviewed the commit in ns-3: *"traffic-control: Add support for marking packets with ECN."*
-- Cloned the ns3-dev repository and explored the Internet and IPv4 modules.
 - Reviewed the *"ayush113/ComputerNetworks-SIM08"* repository on GitHub to understand previous work.
 
 ### Week 3 (_February 9, 2025 - February 16, 2025_)
 - Ran the ns3-dev code and analyzed ECN implementation in IPv4.
 - Studied interactions between Internet and IPv4 modules in ns-3.
 - Executed ECN test cases and explored the IPv4 module functionality.
-- Analyzed ABE (Alternative Backoff with ECN) implementation in *"ayush113’s"* ns-3 repository.
 
 ### Week 4 (_February 16, 2025 - February 23, 2025_)
 - No progress due to mid-semester exams.
