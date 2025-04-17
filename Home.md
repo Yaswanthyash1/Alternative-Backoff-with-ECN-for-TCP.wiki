@@ -41,3 +41,28 @@
 - No major update, continued working on ABE tests and explored the ECN test suite.  
 - Analyzed TCP-BBR working examples and previous test cases.  
 - Developing test cases and studying TCP-BBR implementations.  
+
+### Week 7 _(Mar 9, 2025 - Mar 16, 2025)_  
+- The simulation code was completed, refactored, and the basic `tcp-abe-test.cc` was written.  
+- Test Suite for ABE has been created and added a test case related to TCP Cubic. Faced issues with how to configure and verify test cases.  
+- The Test Suite has been updated, and additionally a test case related to TCP Linux Reno was added.  
+
+### Week 8 _(Mar 16, 2025 - Mar 23, 2025)_  
+- The `tcp-abe-test.cc` file was completed as a group and refactored. GitLab and GitHub were synced, and all work was committed to GitHub.  
+- Test Suite for ABE has been updated in par with Cubic, and added another test case with no ABE. Checked whether they passed — as expected, they passed.  
+- The ABE Test Suite has been updated to incorporate Linux Reno, along with an additional test case for no ABE. The tests were verified, passed successfully, and the changes were committed.  
+- Changed the implementation of ABE accessor into a function so that ECN can be enabled before ABE. Also made changes to the implementation in TCP-Linux-Reno and TCP-CUBIC.  
+
+### Week 9 _(Mar 23, 2025 - Mar 30, 2025)_  
+- Simulated the BBR, Cubic, Cubic with RED, Cubic with ECN, and Cubic with ABE, and obtained the corresponding data files.  
+- Made changes to the code of TCP-New-Reno to incorporate it with ABE.  
+- Migrated the implementation of the getter and setter of `enable_abe` from `socket_state` to `socket_base`.  
+
+### Week 10 _(Mar 30, 2025 - Apr 5, 2025)_  
+- By using Gnuplot, plotted the graphs for all the simulations and made a presentation (PPT) based on the results.  
+- Compared CWND reductions and throughput by plotting graphs from simulation results using Gnuplot.  
+- Worked on simulation code of TCP-New-Reno.  
+- Refined the Toggle Test case to check whether the attribute is correctly implemented or not.  
+
+### Week 11 _(Apr 5, 2025 - Apr 12, 2025)_  
+- Simulated CoDel, CoDel with ECN, and CoDel with ABE, and made a presentation (PPT) based on the simulation results.  
